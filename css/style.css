@@ -1,0 +1,59 @@
+body {
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  background-image: url('../images/089563e068b1e9466dc01a4e205b69457c6950ac.jpg');
+  background-position: 0 0;
+  animation: space-motion 15s infinite linear;
+  cursor: none;
+}
+@keyframes space-motion {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 1524px;
+  }
+}
+.spaceship {
+  width: 150px;
+  position: absolute;
+  transform: translate(-50%, -25%);
+}
+.bullet {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  width: 40px;
+}
+.chickens {
+  display: flex;
+  gap: 15px;
+  width: 800px;
+  flex-wrap: wrap;
+  margin: 50px;
+  position: absolute;
+  list-style: none;
+  animation: chicken-motion 35s linear infinite;
+}
+.chickens img {
+  width: 50px;
+}
+@keyframes chicken-motion {
+  0% {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  33.3% {
+    left: 0;
+    transform: translateX(0);
+  }
+  66.6% {
+    right: 0;
+    transform: translateX(0);
+  }
+  100% {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
